@@ -4,4 +4,4 @@ The version of github.com/vectaport/flowgraph that was published in 2015 has bee
 
 flowgraph [GoDoc](https://godoc.org/github.com/vectaport/flowgraph) [GitHub](https://github.com/vectaport/flowgraph)
 
-(fgbase) [GoDoc](https://godoc.org/github.com/vectaport/fgbase) [GitHub](https://github.com/vectaport/fgbase)
+(fgbase [GoDoc](https://godoc.org/github.com/vectaport/fgbase) [GitHub](https://github.com/vectaport/fgbase))

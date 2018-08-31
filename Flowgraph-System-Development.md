@@ -4,4 +4,4 @@ The version of github.com/vectaport/flowgraph that was published in 2015 has bee
 
 github.com/vectaport/flowgraph [GoDoc](https://godoc.org/github.com/vectaport/flowgraph) [GitHub](https://github.com/vectaport/flowgraph) [Wiki](https://github.com/vectaport/flowgraph/wiki)
 
-(github.com/vectaport/fgbase [GoDoc](https://godoc.org/github.com/vectaport/fgbase) [GitHub](https://github.com/vectaport/fgbase)) [Wiki](https://github.com/vectaport/fgbase/wiki)
+(github.com/vectaport/fgbase [GoDoc](https://godoc.org/github.com/vectaport/fgbase) [GitHub](https://github.com/vectaport/fgbase) [Wiki](https://github.com/vectaport/fgbase/wiki))

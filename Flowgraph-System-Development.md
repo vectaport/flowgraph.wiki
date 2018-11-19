@@ -4,7 +4,7 @@ _**The version of github.com/vectaport/flowgraph that was published in 2015 has 
 
 **github.com/vectaport/flowgraph --> [GoDoc](https://godoc.org/github.com/vectaport/flowgraph) [GitHub](https://github.com/vectaport/flowgraph) [Wiki](https://github.com/vectaport/flowgraph/wiki)**
 
-**(github.com/vectaport/fgbase --> [GoDoc](https://godoc.org/github.com/vectaport/fgbase) [GitHub](https://github.com/vectaport/fgbase) [Wiki](https://github.com/vectaport/fgbase/wiki))**
+**github.com/vectaport/fgbase --> [GoDoc](https://godoc.org/github.com/vectaport/fgbase) [GitHub](https://github.com/vectaport/fgbase) [Wiki](https://github.com/vectaport/fgbase/wiki)**
 
 The flowgraph package allows for the construction of flow-based systems written in Go in the style of an asynchronous hardware chip design.  This can be used to model asynchronous chip designs for design and testing purposes, and allows for the same design model to be used in both hardware and software. It can also be used for constructing [flow-based systems](https://en.wikipedia.org/wiki/Flow-based_programming) on any multi-core or many-core processor supported by the Go environment.  
 

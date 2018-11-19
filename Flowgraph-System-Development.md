@@ -18,4 +18,4 @@ In the beginning [Ken Thompson](http://wiki.c2.com/?KenThompson) gave us pipes b
 
 This package also offers the thrill of creating systems that seemingly run by themselves, with no centralized sequence or storage, ingesting data and producing results on demand, and iterating over it with explicit looping feedback.  If you are like me and have a fundamental fascination in autonomous distributed processing (as found all over nature), I think you'll find this package rewarding to use.
 
-Currently the examples of using the flowgraph package are embedded in flowgraph_test.go.  Other examples of using these concepts can be found in the underlying fgbase package as well in the earlier C++ implementation of much the same at [http://ipl.sf.net](http://ipl.sf.net)
+Currently the examples of using the flowgraph package are embedded in flowgraph_test.go.  Other examples of using these concepts can be found in the underlying [fgbase](https://github.com/vectaport/fgbase) package as well in the earlier C++ implementation of much the same at [http://ipl.sf.net](http://ipl.sf.net)
